@@ -1,7 +1,7 @@
 // api/admin-exposure.js
 // Captures a completed Bottleneck Score quiz: logs it to a Google Sheet
 // (the persistent record), pings the host by email, and sends the person a
-// plain-text email from Eru with their score and what The Core would do
+// plain-text email from Eru with their score and what an AI brain would do
 // about their biggest gap (both emails best-effort only — see appendToSheet
 // vs notifyHost, same pattern as api/book.js).
 // POST /api/admin-exposure  { email, score, answers: number[6] }
@@ -84,21 +84,21 @@ const BOOK_URL = 'https://www.orangaai.com/bottleneck-audit';
 // Index matches QUESTION_LABELS on admin-exposure.html.
 const TOP_GAP = [
   { label: 'a business that stalls when you step away',
-    fix: "Here's what The Core would do about that. It never sleeps, so enquiries, follow-ups and quotes keep moving while you're away. You come back to one short note: done, needs you, couldn't move." },
-  { label: 'enquiries waiting on you, and going to whoever answers first',
-    fix: "Here's what The Core would do about that. The mailroom reads every email as it comes in and gets the reply ready in your voice, so you can send it in one tap and be first to answer." },
+    fix: "Here's what an AI brain would do about that. It's set up to handle the admin, so enquiries, follow-ups and quotes are ready when you get back. Your morning brief tells you what's done, what needs you and what it couldn't get to." },
+  { label: 'enquiries waiting on you and going to whoever answers first',
+    fix: "Here's what an AI brain would do about that. It reads every email and gets the reply ready in your voice, so you can check it, send it and be first to answer." },
   { label: 'business knowledge that only lives in your head',
-    fix: "Here's what The Core would do about that. It starts by getting your business written down once: your prices, your customers, how you work. After that it isn't only in your head." },
+    fix: "Here's what an AI brain would do about that. It starts by getting your business written down once: your prices, your customers, how you work. After that it isn't only in your head." },
   { label: 'having to re-explain your business to AI every time you use it',
-    fix: "Here's what The Core would do about that. It's an AI admin system built around your business, and it reads that before every job, so you never start from scratch." },
+    fix: "Here's what an AI brain would do about that. It's built around your business and reads that before every job, so you never start from scratch." },
   { label: "growth you'd go after if you had the room",
-    fix: "Here's what The Core would do about that. It takes the work that runs through you off your plate, so you have the room to go after it. You just make the decisions." },
+    fix: "Here's what an AI brain would do about that. It takes the work that runs through you off your plate, so you have the room to go after it. You just make the decisions." },
   { label: "a business that's already stretched, with no room to take on more",
-    fix: "Here's what The Core would do about that. It never sleeps, so the business can take on more work without taking on more staff." },
+    fix: "Here's what an AI brain would do about that. It takes the admin off your plate, so the business can take on more work without taking on more staff." },
 ];
 
 const HOW_IT_WORKS = "It's an AI admin system built around your business (your prices, your customers, how you write). It runs around the clock and follows playbooks for jobs like quoting and replying. It prepares the work and you approve it. It never sends, spends or signs anything on its own.";
-const PROOF = "Chanse Perham, who works at Ventas Capital, installed it and says he's getting triple the work done in the same hours, and that he doesn't need an admin at all now.";
+const PROOF = "Chanse Perham, who works at Ventas Capital, installed it and says he's getting triple the work done in the same hours. He also says he doesn't need an admin at all now.";
 const SIGNATURE = [
   'Eru Osborne',
   'FOUNDER · ORANGA AI',

@@ -23,6 +23,16 @@
       "permanent": false
     },
     {
+      "source": "/black-friday",
+      "destination": "/bottleneck-audit",
+      "permanent": false
+    },
+    {
+      "source": "/black-friday-booked",
+      "destination": "/bottleneck-audit",
+      "permanent": false
+    },
+    {
       "source": "/oranga-core",
       "destination": "/how-it-works",
       "permanent": true

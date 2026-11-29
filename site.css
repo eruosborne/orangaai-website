@@ -416,3 +416,69 @@ main > section.section.section--prose { height: auto; min-height: 0; padding-bot
   .lp-flow main > :is(section, .section):not(.hero, .section--hero), .lp-flow footer.closing { padding: 48px 0 !important; }
   .lp-flow main :is(p, li):not(.sr-only, .hero-notice, .eyebrow, .book-hint, .book-error, .book-preview, .hero__lead, .t-lead, .section-head p) { font-size: 17px; }
 }
+
+
+
+/* Brain to engine: the homepage "How it works" diagram (2026-11-29). Two and a half screens tall; the diagram pins
+   while the three steps scroll past. Script: assets/brain-engine/brain-engine.js. */
+#install.bte-section { --h: 2.5; --hm: 2.5; padding: 0; }
+#install.bte-section > .wrap { display: block; height: 100%; }
+.bte { position: sticky; top: var(--nav, 72px); height: calc(100svh - var(--nav, 72px)); display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: clamp(24px, 4vw, 64px); }
+.bte__text { position: relative; }
+.bte__text h2 { margin: 0 0 var(--s-6, 32px); }
+.bte__steps { position: relative; min-height: 15rem; }
+.bte__step { position: absolute; inset: 0 0 auto 0; opacity: 0; transform: translateY(14px); transition: opacity .45s, transform .45s; }
+.bte__step.is-on { opacity: 1; transform: none; }
+.bte__num { font: 500 13px/1 var(--font-mono); color: var(--p-accent, #3dbf9f); letter-spacing: .06em; }
+.bte__step h3 { margin: 10px 0 12px; }
+.bte__step p { margin: 0; color: var(--muted, #b9afa3); max-width: 30rem; }
+.bte__bars { display: flex; gap: 8px; margin-top: var(--s-5, 24px); }
+.bte__bars i { width: 28px; height: 3px; border-radius: 2px; background: rgb(242 235 225 / .2); transition: background .3s; }
+.bte__bars i.is-on { background: #3dbf9f; }
+.bte__stage { position: relative; aspect-ratio: 1; width: min(100%, 600px, calc(100svh - var(--nav, 72px) - 64px)); justify-self: center;
+  border-radius: 28px; overflow: hidden; background: radial-gradient(60% 60% at 50% 48%, #173430 0%, #121a1b 62%, #101415 100%); }
+.bte__traces, .bte__links { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bte__links { overflow: visible; }
+.bte-stub { fill: none; stroke: rgb(94 242 196 / .1); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.bte-stubdot { fill: rgb(94 242 196 / .22); }
+.bte-link { fill: none; stroke: rgb(94 242 196 / .75); stroke-width: 1.8; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.bte-link-glow { fill: none; stroke: rgb(94 242 196 / .25); stroke-width: 6; vector-effect: non-scaling-stroke; stroke-linecap: round; filter: blur(2px); }
+.bte-linkdot { fill: #5ef2c4; }
+.bte-pulse { fill: #f2ebe1; filter: drop-shadow(0 0 1.5px #5ef2c4); }
+.bte-growth, .bte__node { transition: opacity .6s, scale .6s; }
+.bte-growth.is-off { opacity: 0; }
+.bte__orbit { position: absolute; inset: 0; z-index: 3; rotate: var(--orb, 0deg); }
+.bte__node { position: absolute; width: 50px; height: 50px; margin: -25px; border-radius: 50%; background: #fff; display: grid; place-items: center;
+  box-shadow: 0 0 0 2px rgb(94 242 196 / .55), 0 0 18px rgb(94 242 196 / .35), 0 8px 20px rgb(0 0 0 / .4); rotate: calc(-1 * var(--orb, 0deg)); }
+.bte__node.is-off { opacity: 0; scale: .6; }
+.bte__node img { width: 55%; height: 55%; }
+.bte__viz { position: absolute; left: 50%; top: 50%; width: 54%; aspect-ratio: 1; translate: -50% -50%; z-index: 2; --seam: 100%; }
+.bte__viz > canvas, .bte__viz > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bte__brain { clip-path: inset(-10% calc(100% - var(--seam)) -10% -10%); }
+.bte__engine { clip-path: inset(-10% -10% -10% var(--seam)); }
+.bte__seam { position: absolute; top: 4%; bottom: 4%; width: 3px; left: var(--seam); translate: -50% 0; border-radius: 3px;
+  background: linear-gradient(transparent, #f2ebe1 20%, #5ef2c4 50%, #f2ebe1 80%, transparent); box-shadow: 0 0 18px 4px rgb(94 242 196 / .55); opacity: var(--seam-o, 0); }
+.bte__label { position: absolute; left: 20px; top: 18px; z-index: 4; padding: 6px 10px; border-radius: 99px; font: 500 13px/1 var(--font-mono);
+  color: #f2ebe1; letter-spacing: .06em; background: rgb(18 21 23 / .7); border: 1px solid rgb(94 242 196 / .3); }
+.bte-line { fill: none; stroke: #5ef2c4; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+.bte-fill { fill: rgb(61 191 159 / .10); }
+.bte-soft { fill: none; stroke: rgb(94 242 196 / .22); stroke-width: 1; stroke-dasharray: 3 4; }
+.bte-ink { fill: none; stroke: #f2ebe1; stroke-width: 2; }
+.bte-hub { fill: #5ef2c4; }
+.bte-hole { fill: #121517; stroke: #f2ebe1; stroke-width: 1.4; }
+.bte-gear { transform-box: fill-box; transform-origin: center; animation: bte-spin var(--t) linear infinite; animation-direction: var(--dir, normal); }
+.bte-belt { fill: none; stroke: #f2ebe1; stroke-width: 2.2; stroke-dasharray: 6 5; animation: bte-belt 1.2s linear infinite; }
+.bte-guide { animation: bte-guide 3.5s ease-in-out infinite; }
+@keyframes bte-spin { to { rotate: 360deg; } }
+@keyframes bte-belt { to { stroke-dashoffset: -22; } }
+@keyframes bte-guide { 50% { opacity: .45; } }
+@media (max-width: 1023px) {
+  .bte { grid-template-columns: 1fr; align-content: center; gap: 16px; padding-block: 12px; }
+  .bte__text h2 { margin-bottom: 12px; font-size: clamp(24px, 6vw, 34px); }
+  .bte__text { order: 2; } .bte__steps { min-height: 11.5rem; }
+  .bte__stage { width: min(100%, 420px, calc(100svh - var(--nav, 72px) - 300px)); min-width: 260px; }
+  .bte__node { width: 34px; height: 34px; margin: -17px; }
+  .bte__step p { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .bte-gear, .bte-belt, .bte-guide { animation: none; } .bte-pulse { display: none; } }
