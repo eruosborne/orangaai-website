@@ -476,8 +476,10 @@ main > section.section.section--prose { height: auto; min-height: 0; padding-bot
 @media (max-width: 1023px) {
   .bte { grid-template-columns: 1fr; align-content: center; gap: 16px; padding-block: 12px; }
   .bte__text h2 { margin-bottom: 12px; font-size: clamp(24px, 6vw, 34px); }
-  .bte__text { order: 2; } .bte__steps { min-height: 11.5rem; }
-  .bte__stage { width: min(100%, 420px, calc(100svh - var(--nav, 72px) - 300px)); min-width: 260px; }
+  .bte__text { order: 2; }
+  /* steps share one grid cell so the box is as tall as the longest step and the bars never sit on the text (2026-12-16) */
+  .bte__steps { min-height: 0; display: grid; } .bte__step { position: relative; inset: auto; grid-area: 1 / 1; }
+  .bte__stage { width: min(100%, 420px, calc(100svh - var(--nav, 72px) - 340px)); min-width: 200px; }
   .bte__node { width: 34px; height: 34px; margin: -17px; }
   .bte__step p { font-size: 15px; }
 }
