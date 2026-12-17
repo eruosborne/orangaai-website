@@ -459,8 +459,11 @@ main > section.section.section--prose { height: auto; min-height: 0; padding-bot
 .bte__engine { clip-path: inset(-10% -10% -10% var(--seam)); }
 .bte__seam { position: absolute; top: 4%; bottom: 4%; width: 3px; left: var(--seam); translate: -50% 0; border-radius: 3px;
   background: linear-gradient(transparent, #f2ebe1 20%, #5ef2c4 50%, #f2ebe1 80%, transparent); box-shadow: 0 0 18px 4px rgb(94 242 196 / .55); opacity: var(--seam-o, 0); }
-.bte__label { position: absolute; left: 20px; top: 18px; z-index: 4; padding: 6px 10px; border-radius: 99px; font: 500 13px/1 var(--font-mono);
+.bte__label { position: absolute; left: 12px; top: 12px; z-index: 4; padding: 5px 8px; border-radius: 99px; font: 500 11px/1 var(--font-mono);
   color: #f2ebe1; letter-spacing: .06em; background: rgb(18 21 23 / .7); border: 1px solid rgb(94 242 196 / .3); }
+/* a small graphic (under 500px): smaller label so the widest one clears the icons (2026-12-17) */
+.bte__stage { container-type: inline-size; }
+@container (max-width: 499px) { .bte__label { left: 8px; top: 8px; padding: 4px 6px; font-size: 10px; letter-spacing: .02em; } }
 .bte-line { fill: none; stroke: #5ef2c4; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
 .bte-fill { fill: rgb(61 191 159 / .10); }
 .bte-soft { fill: none; stroke: rgb(94 242 196 / .22); stroke-width: 1; stroke-dasharray: 3 4; }
@@ -482,5 +485,7 @@ main > section.section.section--prose { height: auto; min-height: 0; padding-bot
   .bte__stage { width: min(100%, 420px, calc(100svh - var(--nav, 72px) - 340px)); min-width: 200px; }
   .bte__node { width: 34px; height: 34px; margin: -17px; }
   .bte__step p { font-size: 15px; }
+  /* phones and tablets: the graphic is too small for the label to clear the icons; the step heading says the same (2026-12-17) */
+  .bte__label { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .bte-gear, .bte-belt, .bte-guide { animation: none; } .bte-pulse { display: none; } }

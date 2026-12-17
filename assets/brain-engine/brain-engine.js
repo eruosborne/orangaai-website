@@ -174,7 +174,7 @@
     });
   }
   ring(admin, 36, -90, "admin");
-  const outer = ring(growth, 45.5, -60, "growth");
+  const outer = ring(growth, 43, -60, "growth");
   const growthLinks = links.querySelector(".bte-growth");
 
   /* ---------- scroll ---------- */
