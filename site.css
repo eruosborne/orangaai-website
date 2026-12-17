@@ -165,6 +165,16 @@
 /* ---------------- live sections: the booking form and the quiz grow with their content ---------------- */
 main > section.section--live { height: auto; min-height: 100svh; }
 
+/* home hero from 640px: at least the first screen, and taller on a short screen (under about 900px) so
+   the whole inbox window sits inside it instead of running under the next section, as phones already do (2026-12-17) */
+@media (min-width: 640px) {
+  main > .hero.hero--centred { height: auto; min-height: 100vh; min-height: 100svh; }
+  main > .hero.hero--centred:has(> .wrap) { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; }
+  main > .hero.hero--centred > .wrap { height: auto; }
+  /* the window keeps the height it has on a 900px screen, so a short screen shows the same inbox */
+  main > .hero.hero--centred .hero__window { min-height: 310px; }
+}
+
 /* from 1280px: every section but the hero grows with its content and keeps at least its screens,
    the same rule the kit already uses from 640 to 1279px. A fixed height laid longer copy over the
    next section (six spills found 2026-12-16), so new copy can no longer overlap (2026-12-17). */
