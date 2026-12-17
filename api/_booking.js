@@ -20,7 +20,7 @@ const DAYS_AHEAD = 5;
 
 // Days closed to bookings (YYYY-MM-DD, Brisbane). Dropped from the day list,
 // so /api/availability and /api/book both refuse them.
-const BLOCKED_DATES = ['2026-10-27'];
+const BLOCKED_DATES = ['2026-10-27', '2026-12-22'];
 
 const CALL_NAME = 'Bottleneck Audit';
 
