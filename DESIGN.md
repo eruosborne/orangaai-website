@@ -1,273 +1,275 @@
 ---
 name: Oranga AI
-description: The marketing site and funnel for The Core, Oranga AI's AI admin system for owner-operators.
+description: The marketing site for Oranga AI, an AI consultant for owner-operators who sets up an AI brain to handle the admin.
 colors:
   night-stage: "#121517"
   night-raised: "#1B2124"
   night-sunk: "#0D1012"
-  night-deepest: "#0B0E0F"
   warm-ink: "#F2EBE1"
   warm-ink-muted: "#B9AFA3"
-  warm-ink-faint: "#9A9085"
-  teal: "#3DBF9F"
-  teal-deep: "#1B6B5E"
+  working-teal: "#3DBF9F"
   teal-text: "#6FDCC0"
   mint-glow: "#5EF2C4"
-  sage-success: "#A3B585"
   coral-alert: "#E8866E"
-  tag-seafoam: "#9DC4BC"
+  lit-1: "#63C0A9"
+  lit-2: "#56B49D"
+  lit-3: "#52AE97"
+  studio-teal: "#2E7666"
   demo-bg: "#161B1E"
   demo-raised: "#22292D"
   demo-dot: "#343B3F"
   demo-ink: "#ECE6DC"
   demo-body: "#D8D1C6"
   demo-muted: "#A39A8F"
-  lit-1: "#63C0A9"
-  lit-2: "#56B49D"
-  lit-3: "#52AE97"
-  demo-avatar-tan: "#E0B884"
-  demo-avatar-rose: "#C9A7A0"
 typography:
   display:
     fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "clamp(2.4rem, 6vw, 4rem)"
-    fontWeight: 600
-    lineHeight: 1.05
-    letterSpacing: "-0.02em"
+    fontSize: "clamp(38px, 3.24vw + 25.4px, 72px)"
+    fontWeight: 400
+    lineHeight: 1.02
+    letterSpacing: "-0.04em"
   headline:
     fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "clamp(2rem, 4.6vw, 2.75rem)"
-    fontWeight: 600
+    fontSize: "clamp(30px, 1.72vw + 23.3px, 48px)"
+    fontWeight: 400
     lineHeight: 1.1
-    letterSpacing: "-0.015em"
+    letterSpacing: "-0.03em"
   title:
     fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "clamp(1.5rem, 3vw, 1.875rem)"
-    fontWeight: 500
-    lineHeight: 1.2
-    letterSpacing: "-0.01em"
-  body:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "1rem"
+    fontSize: "28px"
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.2
+    letterSpacing: "-0.03em"
   body-large:
     fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "1.125rem"
+    fontSize: "20px"
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.5
+  body:
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.55
   ui:
     fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "0.9375rem"
+    fontSize: "15px"
     fontWeight: 500
-    lineHeight: 1.4
-    letterSpacing: "0.01em"
+    lineHeight: 1
   label:
-    fontFamily: "DM Mono, ui-monospace, SF Mono, Consolas, monospace"
-    fontSize: "0.8125rem"
+    fontFamily: "DM Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    fontSize: "13px"
     fontWeight: 500
-    lineHeight: 1.3
-    letterSpacing: "0.04em"
-  eyebrow:
-    fontFamily: "DM Mono, ui-monospace, SF Mono, Consolas, monospace"
-    fontSize: "0.72rem"
-    fontWeight: 500
-    letterSpacing: "0.14em"
+    lineHeight: 1
+    letterSpacing: "0.06em"
   small:
     fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "0.875rem"
+    fontSize: "14px"
     fontWeight: 400
     lineHeight: 1.45
 rounded:
-  default: "6px"
-  large: "10px"
+  sm: "8px"
+  md: "12px"
+  lg: "20px"
   pill: "999px"
 spacing:
-  xs: "4px"
-  sm: "8px"
-  md: "16px"
-  lg: "24px"
-  xl: "40px"
-  2xl: "64px"
-  3xl: "96px"
+  s1: "4px"
+  s2: "8px"
+  s3: "12px"
+  s4: "16px"
+  s5: "24px"
+  s6: "32px"
+  s7: "48px"
+  s8: "64px"
+  s9: "96px"
+  s10: "128px"
 components:
   button-primary:
-    backgroundColor: "{colors.teal}"
+    backgroundColor: "{colors.working-teal}"
     textColor: "{colors.night-stage}"
     typography: "{typography.ui}"
-    rounded: "{rounded.default}"
-    padding: "13px 24px"
-  button-primary-large:
-    backgroundColor: "{colors.teal-deep}"
-    textColor: "{colors.warm-ink}"
-    rounded: "{rounded.default}"
-    padding: "16px 32px"
+    rounded: "{rounded.pill}"
+    padding: "0 24px"
+    height: "44px"
   button-ghost:
+    backgroundColor: "{colors.night-raised}"
     textColor: "{colors.warm-ink}"
     typography: "{typography.ui}"
-    rounded: "{rounded.default}"
-    padding: "13px 24px"
-  glass-card:
+    rounded: "{rounded.pill}"
+    padding: "0 24px"
+    height: "44px"
+  card:
+    backgroundColor: "{colors.night-raised}"
     textColor: "{colors.warm-ink}"
-    rounded: "{rounded.large}"
-    padding: "18px 44px 18px 20px"
+    rounded: "{rounded.lg}"
+    padding: "32px"
   input-field:
     backgroundColor: "{colors.night-sunk}"
     textColor: "{colors.warm-ink}"
-    rounded: "{rounded.default}"
-    padding: "11px 12px"
+    rounded: "{rounded.sm}"
+    padding: "12px"
+  tag-example:
+    backgroundColor: "{colors.warm-ink-muted}"
+    textColor: "{colors.night-stage}"
+    rounded: "{rounded.pill}"
+    padding: "0 8px"
 ---
 
 # Design System: Oranga AI
 
-> Updated 2026-11-11 with the taste-skill redesign: body text is Figtree and labels DM Mono (Karla and IBM Plex Mono retired on the site), headlines are Bricolage Grotesque at weight 400, buttons are pills in Working Teal with charcoal text, small labels are sentence case, and drawn product windows sit on a lit teal ground. Where the sections below still describe the older build (uppercase mono eyebrows, deep teal buttons, glass cards on the homepage), this note wins. The shared page CSS is `site.css`; the kit is in `assets/`.
+> Rewritten 2026-12-17 from the live site, replacing the pre-redesign file of 2026-11-11. Values here were read from `site.css`, `assets/kit.bundle.css` and the rendered pages. Each page sets its palette and fonts in an inline `:root` block (the `--p-*` and `--font-*` variables), the kit (`assets/kit.bundle.css`, built from `assets/system.css`) supplies the type, spacing, radius and section system. `site.css` holds the site's own components and fixes.
 
 ## Overview
 
 **Creative North Star: "The Night Shift"**
 
-The site is a calm dark room where the work keeps going after the owner has left. Everything sits on a near-black charcoal stage, lit by one source: the glowing glass orb on the homepage and the mint and teal light that comes off it. Nothing is loud. Text is a warm off-white rather than pure white, so the room reads as lamplit rather than screen-bright, and the accent appears where something is working or where the visitor can act.
+The site is a calm dark room where the work keeps going after the owner has left. Every page sits on a near-black charcoal stage with warm off-white text, so the room reads as lamplit rather than screen-bright. The only light in it is teal: the buttons, the lit teal frames behind the drawn product windows and the glowing brain-to-engine diagram.
 
-Density is low and the pace is unhurried. Sections breathe with tall vertical padding, headlines are short and balanced, and the homepage replaces a menu with a row of glass cards that act as the ways in. Details read as instrumentation: small uppercase mono labels with a short teal rule, thin hairline borders and square-cornered buttons. The feeling is a system quietly running under control, not a product demanding attention.
+Density is low and the pace is unhurried. Each section is at least one screen tall, with its heading first and plenty of air under it. Headlines are large, light (weight 400) and tightly tracked. The product is shown, not described: drawn windows of the inbox, the morning brief and quotes sit on lit teal grounds, each marked "Example".
 
 **Key Characteristics:**
-- Dark mode only, on a charcoal stage (#121517), with warm off-white text.
-- One light source: teal and mint, used sparingly for action and life.
-- Glass cards with blur, a thin mint edge and a soft shadow.
-- Engineered details: mono eyebrows, hairlines and 6px corners, never pills on buttons.
-- Slow, eased motion that settles rather than bounces.
+- Dark only, on Night Stage with Warm Ink text. No light sections on the live site.
+- One light source: Working Teal for action, the lit teal ground behind product windows, Mint Glow in the diagram.
+- Light-weight Bricolage Grotesque headlines over Figtree body text.
+- Pill buttons, 20px cards and hairline dividers. No glass, no eyebrows.
+- Drawn product windows as the main imagery, plus Eru's own photos.
 
 ## Colors
 
-A warm charcoal night lit by a single teal-to-mint glow, with warm paper-coloured text.
+A warm charcoal night lit by a single teal glow, with warm paper-coloured text.
 
 ### Primary
-- **Working Teal** (#3DBF9F): the accent for text, icons, borders, eyebrow rules and focus rings. It has 8:1 contrast on the stage.
-- **Deep Teal** (#1B6B5E): button fills only, always with Warm Ink text (5.4:1).
-- **Bright Teal Text** (#6FDCC0): small teal text that has to stand out, button borders and hover states (11:1).
-- **Mint Glow** (#5EF2C4): the orb's own light. It is used in the hero only, for the highlighted word in a headline, the card arrows and glow shadows.
+- **Working Teal** (#3DBF9F): the action colour. Primary button fills (with Night Stage text), links, focus rings, the progress bars and small accents such as step numbers. Its share of any screen stays small.
+- **Bright Teal Text** (#6FDCC0): teal text that has to read at small sizes on the stage.
+- **Mint Glow** (#5EF2C4): light, not paint. The brain-to-engine diagram's lines and glow. Never a fill.
+
+### The lit ground
+- **Lit Teal** (#63C0A9 to #52AE97, `--lit-gradient`): the radial ground behind every drawn product window in a feature card. Bright enough that a dark window stands clear of it.
+- **Studio Teal** (#2E7666): the deeper lit ground for wide frames (`.frame--lit`).
 
 ### Neutral
-- **Night Stage** (#121517): the canvas of the whole site.
-- **Night Raised** (#1B2124): raised surfaces such as cards, the top bar and chat panels.
-- **Night Sunk** (#0D1012): recessed surfaces such as the footer, input fields and mock-up chrome.
-- **Night Deepest** (#0B0E0F): the darkest zone background, for sections that need to step back further.
-- **Warm Ink** (#F2EBE1): primary text (15.5:1).
-- **Warm Ink Muted** (#B9AFA3): secondary text and subheadings (8.5:1).
-- **Warm Ink Faint** (#9A9085): labels, captions and metadata (5.9:1).
-- **Hairline** (rgba(242, 235, 225, 0.10)) and **Strong Hairline** (rgba(242, 235, 225, 0.22)): borders and dividers.
+- **Night Stage** (#121517): the canvas of every page and the nav bar.
+- **Night Raised** (#1B2124): cards, quote cards, the secondary button and surface sections.
+- **Night Sunk** (#0D1012): input fields and recessed areas.
+- **Warm Ink** (#F2EBE1): headings and primary text (about 15:1 on the stage).
+- **Warm Ink Muted** (#B9AFA3): body paragraphs and secondary text (about 8:1). Also the fill of the "Example" tag.
+- **Hairline**: Warm Ink at 8 to 11% opacity, for card borders, the nav's bottom edge and FAQ dividers.
 
 ### Status
-- **Sage** (#A3B585): success and done states.
 - **Coral** (#E8866E): alerts only.
-- **Seafoam** (#9DC4BC): tags.
 
 ### Demo windows
-The drawn product UI (inbox, chat, notes, panels) uses its own steps, one notch warmer and dimmer than the page, so a window reads as a screen and not as page text. Tokens live at the top of `site.css`: `--demo-bg` (#161B1E), `--demo-raised` (#22292D), `--demo-dot` (#343B3F), `--demo-ink` (#ECE6DC), `--demo-body` (#D8D1C6) and `--demo-muted` (#A39A8F, about 6:1 on demo-bg). The lit teal frames behind the windows use `--lit-gradient`, built from `--lit-1` to `--lit-3`. Inbox avatars use Teal, Seafoam and two demo tints (#E0B884, #C9A7A0) with charcoal initials. Every window carries the "Example" tag.
+The drawn product UI uses its own steps, one notch warmer and dimmer than the page, so a window reads as a screen and not as page text: Demo Background (#161B1E), Demo Raised (#22292D), Demo Dot (#343B3F), Demo Ink (#ECE6DC), Demo Body (#D8D1C6) and Demo Muted (#A39A8F). Every window carries the "Example" tag.
 
 ### Named Rules
-**The One Light Rule.** Teal and mint are the only light in the room. Any other hue appears only as a status colour, and the accent stays a small share of any screen.
+**The One Light Rule.** Teal is the only light in the room. Any other hue appears only as a status colour or inside a real logo.
 
-**The Glow Stays Home Rule.** Mint Glow belongs to the hero and the orb. Elsewhere use Working Teal or Bright Teal Text.
+**The Warm Ink Rule.** Text is never pure white. Use Warm Ink or Warm Ink Muted.
 
-**The Warm Ink Rule.** Text is never pure white. Use Warm Ink, Muted or Faint.
+**The Lit Ground Rule.** A drawn product window always sits on the lit teal ground, never straight on the stage.
 
 ## Typography
 
-**Display Font:** Bricolage Grotesque (with system-ui)
+**Display Font:** Bricolage Grotesque (with system-ui), loaded at 96% width
 **Body Font:** Figtree (with system-ui)
 **Label Font:** DM Mono (with ui-monospace)
 
-**Character:** Bricolage gives headlines a confident grotesque with a little personality, Karla keeps long reading plain and friendly, and Plex Mono adds the readout feel to labels.
+**Character:** Bricolage at a light weight gives headlines a confident, slightly human grotesque. Figtree keeps reading plain and friendly. DM Mono is kept for small readouts such as the diagram's label, never as a costume for headings.
 
 ### Hierarchy
-- **Display** (600, clamp(2.4rem to 4rem), 1.05, -0.02em): page heroes. The homepage hero headline runs smaller (clamp(1.9rem to 3rem)) so the orb stays the centrepiece.
-- **Headline** (600, clamp(2rem to 2.75rem), 1.1): section headings, with the section head held to about 40ch.
-- **Title** (500, clamp(1.5rem to 1.875rem), 1.2): sub-sections and card titles.
-- **Body** (400, 1rem, 1.6) and **Body Large** (400, 1.125rem, 1.6): reading text, held to about 42 to 56ch. The page base is 17px.
-- **UI** (500, 0.9375rem, 0.01em): buttons and controls.
-- **Label** (Plex Mono 500, 0.8125rem, 0.04em, uppercase): card labels and data captions.
-- **Eyebrow** (Plex Mono 500, 0.72rem, 0.14em, uppercase): the section label above a heading, led by an 18px Working Teal rule.
+- **Display** (400, 38px to 72px, line-height 1.02, -0.04em): the page hero headline, one per page.
+- **Headline** (400, 30px to 48px, 1.1, -0.03em): section headings. On phones they step down further, to about 24 to 32px.
+- **Title** (400, 28px on desktop and 24px on phones, 1.2): card and step headings.
+- **Body Large** (400, 20px on desktop and about 17px on phones, 1.5): section lead paragraphs in Warm Ink Muted.
+- **Body** (400, 16px, 1.55): reading text, held under about 75 characters a line.
+- **UI** (500, 15px, 14px on phones): buttons and controls.
+- **Label** (DM Mono 500, 13px, 0.06em): small readouts only.
 
 ### Named Rules
-**The Readout Rule.** Small uppercase text is always Plex Mono, tracked wide, in Warm Ink Faint or Muted.
+**The Light Headline Rule.** Headlines are weight 400 and tightly tracked. Size carries the hierarchy, not weight.
 
-**The Balanced Headline Rule.** Hero and section headlines use `text-wrap: balance` and stay short enough to sit on two or three lines on a phone.
+**The No Eyebrow Rule.** No small label above a heading. A heading carries its own weight. Where a label held real information (a date, a time), it moves into the lead.
+
+**The Balanced Headline Rule.** Headlines use `text-wrap: balance` and stay short enough to sit on two or three lines on a phone.
 
 ## Layout
 
-Content sits in a centred container with a 1200px maximum width and side padding of clamp(20px, 5vw, 56px). Sections stack vertically with tall padding (clamp(80px, 12vh, 96px), and more on alternate sections), so each section reads as its own screen. The spacing scale is 4, 8, 16, 24, 40, 64 and 96px.
+A 12-column grid in a centred container, with 24px gutters (12px on phones). The spacing scale is 4, 8, 12, 16, 24, 32, 48, 64, 96 and 128px.
 
-The homepage hero fills at least the full viewport height. The headline is at the top, the orb is behind it and the glass cards run in a five-column row at the bottom. Inner pages use a slim page bar instead of a nav: the logo, a Book button and a fixed round back button in glass.
+The page is a stack of screens. Every section starts 120px under its top (96px on phones) with its heading first and keeps 72px at its foot (48px on phones). Each section is at least one screen tall (two for a two-group section) and grows past that when its content needs more room, at every width. Only the home page hero is held to exactly one screen. The fixed nav is 72px tall (56px on phones).
 
-Grids collapse at 900px (three or more columns down to two) and at 600px (to one column). The 767/768px breakpoint switches hero and card arrangements for phones.
+Sections never overlap: a section that needs more room grows rather than laying its last rows over the next one. Eru dislikes empty space, so a short section is never padded to two screens to make room.
+
+The kit's breakpoints are 640px (phone to tablet), 1024px (tablet to desktop grid) and 1280px (desktop type and spacing). Phones stack every grid into one column.
+
+### Named Rules
+**The Grow, Never Spill Rule.** A section is at least its screens tall and grows with its content. Check new copy at 1280x720, 1366x768, 1440x900 and 390x844 before it ships.
 
 ## Elevation & Depth
 
-Depth is mostly tonal, with three surface levels: Night Sunk below the stage, the stage itself and Night Raised above it. Separate sections use hairlines rather than shadows. Real shadows appear only on glass elements, where they pair with blur to suggest a pane floating over the dark stage, and on small chat and booking UI.
+Depth is tonal: the stage, Night Raised cards above it and Night Sunk fields below it, separated by hairlines. Cards carry only a faint top highlight and a 2px contact shadow, so they read as raised paper, not floating panes. The one real light effect is the glow in the brain-to-engine diagram.
 
 ### Shadow Vocabulary
-- **Glass rest** (`box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 12px 32px rgba(0, 0, 0, 0.35)`): glass cards and the back button at rest. The inset line catches light on the top edge.
-- **Glass lift** (`box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 16px 40px rgba(0, 0, 0, 0.4), 0 0 24px rgba(94, 242, 196, 0.18)`): glass cards on hover or focus, adding a faint mint halo.
-- **Mint halo** (`box-shadow: 0 0 18px rgba(94, 242, 196, 0.18)`): badges and photos inside glass cards.
-- **Small UI** (`box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4)`): chat bubbles and small controls.
+- **Card rest** (`box-shadow: inset 0 1px 0 oklch(1 0 0 / .07), 0 1px 2px oklch(0 0 0 / .06)`): every card and quote card.
 
 ### Named Rules
-**The Tonal First Rule.** Separate with surface tone and hairlines. A shadow appears only where something is glass or floats.
+**The Tonal First Rule.** Separate with surface tone and hairlines. No drop shadows on sections and no glass.
 
 ## Shapes
 
-Corners are gently squared: 6px on buttons, inputs and focus rings, and 10px on glass cards and larger panels. Buttons are rectangular and engineered, never pills. Fully round shapes are kept for the orb, the back button and status dots. Borders are 1px hairlines in Warm Ink at low opacity or in mint on glass.
+Corners are soft and consistent: 20px on cards, quote cards and the diagram frame, 12px on panels inside cards and 8px on inputs. Buttons, tags and the nav's menu toggle are full pills. Fully round shapes are kept for avatars, tool icons and status dots. Borders are 1px hairlines in Warm Ink at low opacity.
 
 ## Components
 
 ### Buttons
-Rectangular and engineered, not pills.
-- **Shape:** gently squared corners (6px).
-- **Primary:** a Deep Teal fill with Warm Ink text and a Bright Teal Text border, padded 13px 24px (large: 16px 32px). On hover it fades to 85% opacity.
-- **Ghost:** transparent with a Warm Ink border and text. On hover the border and text turn Bright Teal Text.
-- **Focus:** a 2px Working Teal outline, offset 3px.
-- An optional 14px arrow icon sits after the label.
+Calm pills, one primary action per view.
+- **Shape:** full pill (999px), 44px tall.
+- **Primary:** a Working Teal fill with Night Stage text, Figtree 500 at 15px, padded 0 24px. Usually "Book a call", with a small arrow after the label.
+- **Secondary:** a Night Raised fill with Warm Ink text, same shape and size.
+- **Focus:** a 2px outline in the action colour, offset 2px.
+- **Hover:** a quick ease-out (150ms in, 120ms out), with the arrow nudging 3px right.
 
-### Glass Cards
-The signature component and the ways into the site.
-- **Corner Style:** 10px.
-- **Background:** smoked glass (rgba(18, 26, 28, 0.55)) with a 14px blur and 140% saturation. The primary card is tinted teal (rgba(40, 150, 128, 0.28)) with a stronger mint border.
-- **Border:** 1px mint at 18% opacity, rising to 50% on hover.
-- **Content:** a Plex Mono uppercase label above a Bricolage title, pinned to the bottom, with a Mint Glow arrow at the bottom right.
-- **Hover:** lifts 4px and tilts back 6deg in perspective, adds the mint halo and nudges the arrow 3px right. Reduced motion removes the movement.
+### Cards
+- **Corner Style:** 20px.
+- **Background:** Night Raised with a hairline border.
+- **Padding:** 32px on desktop, 20px on phones.
+- **Feature cards** pair a title and a short paragraph with a drawn product window on the lit teal ground beneath.
+
+### Drawn product windows
+The site's signature imagery: small, honest mock-ups of the inbox, the morning brief, quotes, follow-up rules and connected tools, built in HTML from the demo colours. Each sits on the lit teal ground, fades out at the foot of its card and carries the "Example" tag. They are decoration with an accessible description, never the only place a fact appears.
+
+### Brain-to-engine diagram
+The home page and /how-it-works "How it works" section. A glowing brain becomes an engine as the visitor scrolls through three steps, with real tool icons connected around it. The steps are real text beside it. On phones and tablets the corner label is hidden and the step heading carries it.
 
 ### Inputs / Fields
-- **Style:** a Night Sunk fill, a Strong Hairline border, 6px corners, padded 11px 12px, Karla at 1rem.
-- **Labels:** 0.88rem Karla in Warm Ink Muted, with optional fields marked in Faint.
-- **Focus:** the border turns Bright Teal Text, with no glow.
+- **Style:** a Night Sunk fill, a Warm Ink border at 22% opacity, 8px corners, padded 12px, Figtree at 16px (so phones don't zoom).
+- **Quiz options:** each radio sits inside a full-card label, so the whole card is the tap target.
 
 ### Navigation
-- **Public pages:** the centred nav: orb and wordmark, four links (Product, Results, About, Quiz), a Book a call button and a menu toggle on phones.
-- **Landing and funnel pages** (watch, webinar, workshop, brain-booking, booked): the orb and wordmark with at most one button, pointing at that page's own action.
-
-### Eyebrow (retired 2026-11-11)
-No small label above headings. A heading carries its own weight. Where a label held real information (a date, a time), it moves into the hero notice or the lead.
+- **Public pages:** a fixed Night Stage bar with a hairline foot: the orb and wordmark, four links (Product, Results, About, Quiz) and a "Book a call" pill. On phones the links fold into a round menu toggle.
+- **Landing pages** (watch, time-back, webinar, workshop, brain-booking, booked): the orb and wordmark with at most one button, pointing at that page's own action.
 
 ### FAQ
-A list of `details` rows separated by hairlines, each with a Bricolage question and a Plex Mono "+" in Bright Teal Text.
+A list of rows divided by hairlines, 24px apart, each with a Bricolage question and its answer in Body text.
 
-### The Orb
-A live 3D glass orb in icy blue and mint on the homepage stage. It fades in and settles from 103% scale once its first frames draw. Visitors without WebGL, JavaScript or motion get a static image of it instead.
+### Closing
+The public pages end on the same closing: a short headline and lead with the "Book a call" pill, then a very large "AI brain" wordmark, then the footer columns.
+
+### The orb
+The brand mark. A small orb (`images/orb-96.png`) beside the wordmark in the nav and as the browser-tab icon. The large image (`images/orb-fallback.png`) is kept for the /about page and the search-engine logo only.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep every page on the Night Stage (#121517) with Warm Ink text.
-- **Do** use Deep Teal (#1B6B5E) for button fills and Working Teal (#3DBF9F) for text, icons and borders.
-- **Do** lead section headings with the mono eyebrow and its teal rule.
-- **Do** use the glass recipe exactly (55% smoked fill, 14px blur, 18% mint border, 10px corners) wherever a card floats over the stage.
-- **Do** ease motion with cubic-bezier(0.22, 1, 0.36, 1) and give every movement a reduced-motion fallback.
+- **Do** keep every page on Night Stage (#121517) with Warm Ink text.
+- **Do** use Working Teal for the primary button fill, with Night Stage text.
+- **Do** show the product through drawn windows on the lit teal ground, tagged "Example".
+- **Do** let a section grow with its content. Check new copy at real laptop and phone sizes.
+- **Do** ease motion with the kit's ease-out (`cubic-bezier(.2, .8, .2, 1)`) and give every movement a reduced-motion fallback.
 
 ### Don't:
-- **Don't** use pill-shaped buttons. Buttons have 6px corners.
-- **Don't** use pure white text or a light background. The site is dark only.
-- **Don't** spread Mint Glow beyond the hero and glass elements.
-- **Don't** add a second accent hue. Sage, Coral and Seafoam are status colours only.
-- **Don't** use robot, neon or circuit-board imagery.
-- **Don't** use drop shadows on flat sections. Separate them with tone and hairlines.
+- **Don't** use pure white text or light sections. The site is dark only.
+- **Don't** add a second accent hue. Coral is for alerts only.
+- **Don't** put a small label or eyebrow above a heading.
+- **Don't** use glass, blur or drop shadows on sections.
+- **Don't** use the 362KB orb image for anything shown under about 100px. Use `orb-96.png`.
+- **Don't** use robot or neon imagery, or stock photos.
